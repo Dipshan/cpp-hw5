@@ -1,0 +1,9 @@
+8
+NewYork		75	59	28	0 3 8 7 3 0 0 0
+Baltimore	71	63	28	3 0 2 7 4 0 0 0
+Boston		69	66	27	8 2 0 0 0 0 0 0
+Toronto		63	72	27	7 7 0 0 0 0 0 0
+Detroit		49	86	27	3 4 0 0 0 0 0 0
+Atlanta         83 	71  	8  	0 0 0 0 0 0 1 1
+Philia          80 	79  	3  	0 0 0 0 0 1 0 2
+Washington	77 	82  	3  	0 0 0 0 0 1 2 0
